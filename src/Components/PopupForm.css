@@ -1,0 +1,74 @@
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.popup-form {
+  background: #121212;
+  padding: 30px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+  color: #fff;
+}
+
+.popup-form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.popup-form .row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.popup-form input,
+.popup-form select,
+.popup-form textarea {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background: #1c1c1c;
+  color: white;
+  font-size: 15px;
+  width: 100%;
+}
+
+.popup-form textarea {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.submit-btn {
+  background: #ff4a57;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}

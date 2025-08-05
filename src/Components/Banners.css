@@ -1,0 +1,31 @@
+.banner {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+/* By default show only desktop banner */
+.desktop-banner {
+  display: block;
+}
+
+.mobile-banner {
+  display: none;
+}
+
+/* MOBILE - Show mobile banner only on small screen */
+@media (max-width: 768px) {
+  .desktop-banner {
+    display: none;
+  }
+
+  .mobile-banner {
+    display: block;
+  }
+}
